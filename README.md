@@ -50,7 +50,7 @@ Alternatively, build from source:
 ```bash
 git clone https://github.com/albertsonj012-lang/MiiraCrypt
 cd MiiraCrypt
-miiracrypt.exe
+miiracrypt.exe (".\miiracrypt.exe" for PowerShell)
 ```
 
 The executable will be available in:
