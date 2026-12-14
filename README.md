@@ -52,13 +52,6 @@ git clone https://github.com/albertsonj012-lang/MiiraCrypt
 cd MiiraCrypt
 miiracrypt.exe (".\miiracrypt.exe" for PowerShell)
 ```
-
-The executable will be available in:
-
-```text
-target/release/
-```
-
 ## Security Notice
 
 - Keep your passwords safe. Encrypted files cannot be recovered without the correct password.
