@@ -65,7 +65,7 @@ miiracrypt.exe (".\miiracrypt.exe" for PowerShell)
 
 **Platform:** Windows
 
-**License:** Not specified yet.
+**License:** MIT.
 
 ---
 
